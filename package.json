@@ -1,0 +1,13 @@
+{
+  "name": "landlord-app",
+  "version": "1.0.0",
+  "description": "Landlord Management App",
+  "dependencies": {
+    "@capacitor/core": "6.2.1",
+    "@capacitor/android": "6.2.1",
+    "@capacitor/ios": "6.2.1"
+  },
+  "scripts": {
+    "build": "echo 'No build script needed'"
+  }
+}
